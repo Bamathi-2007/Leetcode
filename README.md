@@ -48,6 +48,7 @@ Daily Streak
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Bamathi-2007/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
 |  |
@@ -83,6 +84,7 @@ Daily Streak
 | [0075-sort-colors](https://github.com/Bamathi-2007/Leetcode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Bamathi-2007/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bamathi-2007/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bamathi-2007/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Bamathi-2007/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/Bamathi-2007/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -136,6 +138,7 @@ Daily Streak
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Bamathi-2007/Leetcode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Bamathi-2007/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/Bamathi-2007/Leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Bamathi-2007/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -148,6 +151,7 @@ Daily Streak
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bamathi-2007/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Bamathi-2007/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bamathi-2007/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bamathi-2007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -159,6 +163,7 @@ Daily Streak
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 | [0594-longest-harmonious-subsequence](https://github.com/Bamathi-2007/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/Bamathi-2007/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/Bamathi-2007/Leetcode/tree/master/1512-number-of-good-pairs) |
@@ -223,4 +228,8 @@ Daily Streak
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bamathi-2007/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
