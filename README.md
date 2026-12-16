@@ -70,12 +70,14 @@ Daily Streak
 | ------- |
 | [0020-valid-parentheses](https://github.com/Bamathi-2007/Leetcode/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Bamathi-2007/Leetcode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/Bamathi-2007/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [1021-remove-outermost-parentheses](https://github.com/Bamathi-2007/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Bamathi-2007/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Bamathi-2007/Leetcode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/Bamathi-2007/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0303-range-sum-query-immutable](https://github.com/Bamathi-2007/Leetcode/tree/master/0303-range-sum-query-immutable) |
 ## Array
 |  |
@@ -234,4 +236,8 @@ Daily Streak
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bamathi-2007/Leetcode/tree/master/0169-majority-element) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Bamathi-2007/Leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
