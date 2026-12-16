@@ -1,4 +1,5 @@
 class MyQueue {
+
     Stack<Integer> s1;
     Stack<Integer> s2;
 
@@ -8,15 +9,17 @@ class MyQueue {
     }
     
     public void push(int x) {
+        
         while(!s1.isEmpty()){
             s2.push(s1.pop());
         }
 
-        s2.push(x);
+        s1.push(x);
 
         while(!s2.isEmpty()){
             s1.push(s2.pop());
         }
+
     }
     
     public int pop() {
@@ -24,7 +27,7 @@ class MyQueue {
     }
     
     public int peek() {
-       return s1.peek(); 
+        return s1.peek();
     }
     
     public boolean empty() {
