@@ -4,15 +4,12 @@ class Solution {
         int max = 0;
 
         for(int i=0; i<nums.length; i++){
-            if(nums[i] == 1){
+            while(i < nums.length && nums[i] == 1){
                 count++;
+                i++;
             }
-            else{
-                count = 0;
-            }
-            if(count > max){
-                max = count;
-            }
+            max = Math.max(count, max);
+            count = 0;
         }
 
         return max;
