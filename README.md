@@ -7,6 +7,7 @@ Daily Streak
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Bamathi-2007/Leetcode/tree/master/0043-multiply-strings) |
+| [0066-plus-one](https://github.com/Bamathi-2007/Leetcode/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/Bamathi-2007/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0258-add-digits](https://github.com/Bamathi-2007/Leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Bamathi-2007/Leetcode/tree/master/0412-fizz-buzz) |
@@ -88,6 +89,7 @@ Daily Streak
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Bamathi-2007/Leetcode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/Bamathi-2007/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Bamathi-2007/Leetcode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Bamathi-2007/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bamathi-2007/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
